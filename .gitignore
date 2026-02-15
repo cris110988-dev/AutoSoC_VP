@@ -1,0 +1,11 @@
+.vscode
+run
+lib
+!sw/or1k/bsp/lib
+*.log
+log
+sw/or1k/bsp/build
+*.dsn
+*.trn
+*.vcd
+.simvision

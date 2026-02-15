@@ -1,0 +1,7 @@
+gcc/9.3.0
+systemc/2.3.3
+cci
+sge
+git/latest
+crosscompiler/openrisc/or1k-elf/gcc5.2
+vscode/1.96

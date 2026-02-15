@@ -1,0 +1,16 @@
+#%Module1.0
+
+proc ModulesHelp { } {
+    puts stderr "	This module sets the environment variable SC_CCI_HOME and "
+    puts stderr "	appends the library's location to LD_LIBRARY_PATH."
+}
+
+module-whatis   "Sets paths for Accellera SystemC CCI library."
+set version 1.0.1
+set root   /sprt/scratch/ernesto/tools/cci-1.0.1
+
+setenv SC_CCI_HOME $root
+append-path LD_LIBRARY_PATH $root/lib64
+#conflict systemc
+#conflict xcelium
+#conflict incisive
